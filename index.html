@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#f7f4ed" />
+  <meta name="description" content="Birlikte yazılan öykülerin okuma ve keşif alanı." />
+  <title>Birlikte — Öyküler birlikte güzelleşir</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Literata:opsz,wght@7..72,400;7..72,500;7..72,600;7..72,700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="announcement"><span class="sparkle">✳</span> Tek öykü. Birçok yazar. Sonsuz olasılık. <button data-action="challenge">Bu haftanın yazma konusu <span>↗</span></button></div>
+  <header class="topbar">
+    <a class="brand" href="#home" aria-label="Birlikte ana sayfa"><span class="brand-mark">b</span><span>birlikte<span class="brand-period">.</span></span></a>
+    <nav class="desktop-nav" aria-label="Ana gezinme">
+      <a class="nav-link active" href="#home" data-nav="home">Ana sayfa</a><a class="nav-link" href="#discover" data-nav="discover">Keşfet</a><a class="nav-link" href="#categories" data-nav="categories">Kategoriler</a><a class="nav-link" href="#library" data-nav="library">Kitaplığım</a>
+    </nav>
+    <div class="top-actions"><button class="icon-button search-trigger" aria-label="Ara" data-action="search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="6.4"/><path d="m16 16 4.2 4.2"/></svg></button><button class="avatar" data-action="profile" aria-label="Profiliniz">C</button><button class="button button-dark top-write" data-action="start">＋ <span>Öykü başlat</span></button></div>
+  </header>
+  <main id="app">
+    <section class="hero page-width" id="home">
+      <div class="hero-copy"><div class="eyebrow"><span class="eyebrow-dot"></span> ORTAK YAZILAN ÖYKÜLER</div><h1>Bir öyküyü<br>başlat. Sonrasını<br><em>birlikte yazalım.</em></h1><p>Oku, kaldığı yerden sürdür. İstersen adınla, istersen Konuk Yazar olarak — hesap açmadan.</p><div class="hero-buttons"><button class="button button-dark" data-action="discover">Öyküleri keşfet <span>↗</span></button><button class="button button-light" data-action="start"><span class="plus">＋</span> İlk satırı yaz</button></div><div class="hero-social"><span class="hero-star">✳</span><span>Her bölüm, başka bir yazarın devamına açık.</span></div></div>
+      <div class="hero-art" aria-label="Birlikte topluluğundan kitaplar"><div class="art-note note-top"><span>✦</span> birlikte yazıldı</div><div class="book book-back"><div class="book-sun"></div><small>BİRLİKTE ÖYKÜSÜ</small><strong>YAĞMURDAN<br>SONRA</strong><i>ara sokaklardan</i></div><div class="book book-mid"><div class="mid-moon">☾</div><small>BİR ÖYKÜ</small><strong>MAVİ<br>SAAT</strong><i>devam ediyor</i></div><div class="book book-front"><div class="front-flower">✿</div><small>HERKESİN<br>BİR PAYI VAR</small><strong>Yaban<br>Çiçeği</strong><i>12 ses, tek öykü</i></div><div class="art-note note-bottom"><span class="note-avatars">L&nbsp; S&nbsp; K</span><span>8. bölüm yayında</span><b>↗</b></div><div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div></div>
+      <div class="hero-bottomline"><span>GÜZEL ÖYKÜLER BİZİ YAKINLAŞTIRIR</span><span class="line"></span><span>YENİ ÖYKÜNÜ BULMAK İÇİN KAYDIR&nbsp; ↓</span></div>
+    </section>
+    <section class="community-strip page-width"><div><span class="strip-icon">✳</span><span><b>Herkesten bir parça.</b> Kocaman bir öykü.</span></div><span class="strip-divider"></span><div class="strip-right"><span>BİR SATIR OKU</span><span class="strip-arrow">→</span><span>İZ BIRAK</span><span class="strip-arrow">→</span><span>DEVRET</span></div></section>
+    <section class="section page-width featured-section" id="discover"><div class="section-head"><div><div class="eyebrow muted-eyebrow">HAYAL GÜCÜNÜN BIRAKTIĞI YERDEN</div><h2>Geceyi uzatmaya <em>değer öyküler.</em></h2></div><a class="text-link" href="#all" data-action="discover">Tüm öyküler <span>↗</span></a></div><div class="story-grid" id="featured-grid"></div></section>
+    <section class="quote-band"><div class="quote-inner page-width"><span class="quote-mark">“</span><p>Yarım kalan bir cümle,<br><em>başkasının başlangıcıdır.</em></p><div class="quote-side">BİR ÖYKÜ<br>ÇOK SES<br>TEK AKIŞ</div><span class="quote-flower">✳</span></div></section>
+    <section class="section page-width trending-section"><div class="section-head"><div><div class="eyebrow muted-eyebrow">GÜNDEMDEKİLER</div><h2>Kenar notlarında <em>biraz heyecan.</em></h2></div><div class="section-controls"><button class="round-arrow" aria-label="Önceki" data-action="scroll-trending">←</button><button class="round-arrow" aria-label="Sonraki" data-action="scroll-trending">→</button></div></div><div class="trending-row" id="trending-grid"></div></section>
+    <section class="category-section" id="categories"><div class="page-width category-inner"><div><div class="eyebrow">BUL BAKALIM HANGİ ÖYKÜYÜ ARIYORSUN</div><h2>Canın nasıl bir<br>öykü <em>istiyor?</em></h2><p>Bir hisse kapıl. Bakalım nereye götürecek.</p><a class="text-link light-link" href="#all" data-action="discover">Tüm türlere göz at <span>↗</span></a></div><div class="category-pills" id="category-list"></div><div class="category-doodle">✳</div></div></section>
+    <section class="section page-width looking-section"><div class="looking-card"><div class="looking-copy"><div class="eyebrow muted-eyebrow">SIRADAKİ BÖLÜM SENİ BEKLİYOR</div><h2>Bazı öyküler<br><em>seni bekliyor.</em></h2><p>Yazarlar sayfada sana biraz yer bıraktı. Hayal gücünü al, bakalım neler olacak.</p><button class="button button-dark" data-action="open-looking">Sıradaki bölümünü bul <span>↗</span></button><div class="looking-count"><span class="looking-dots"><i></i><i></i><i></i></span><b>18 öykü</b> yeni bir ses arıyor</div></div><div class="looking-art"><div class="looking-frame"><span>SIRADAKİ SATIR<br>SENİN OLABİLİR</span><b>…</b><i>✳</i></div><div class="floating-scribble">öyküyü<br>sürdür <span>↗</span></div></div></div></section>
+    <section class="section page-width recently-section"><div class="section-head"><div><div class="eyebrow muted-eyebrow">AKIŞTA YENİLER</div><h2>Yeni çevrilen <em>sayfalar.</em></h2></div><a href="#all" class="text-link" data-action="discover">En yeniler <span>↗</span></a></div><div class="recent-list" id="recent-list"></div></section>
+    <section class="challenge-band"><div class="page-width challenge-inner"><div class="challenge-icon">✺</div><div><div class="eyebrow">BİZDEN KÜÇÜK BİR İLHAM</div><h2>Ya ay sana<br><em>bir mektup yazsaydı?</em></h2><p>Haftalık yazma konumuz küçük bir kıvılcım, kocaman bir hayal.</p></div><div class="challenge-right"><span>BU HAFTANIN KONUSU</span><b>“Aydan bir mektup<br>gelir.”</b><button data-action="challenge">Bu konudan bir öykü yaz <span>↗</span></button></div><div class="challenge-decoration">✳</div></div></section>
+  </main>
+  <footer class="footer"><div class="page-width footer-inner"><a class="brand footer-brand" href="#home"><span class="brand-mark">b</span><span>birlikte<span class="brand-period">.</span></span></a><span>Birçok ses, biraz da sihir.</span><span>© 2026 Birlikte topluluğu</span></div></footer>
+  <nav class="mobile-nav"><a href="#home" data-nav="home"><span>⌂</span>Ana sayfa</a><a href="#discover" data-nav="discover"><span>⌕</span>Keşfet</a><button data-action="start"><span>＋</span>Yaz</button><a href="#library" data-nav="library"><span>▤</span>Kitaplık</a><a href="#profile" data-action="profile"><span>◉</span>Sen</a></nav>
+  <div id="overlay-root"></div><div class="toast" id="toast" role="status"></div>
+  <script src="app-tr.js"></script>
+</body>
+</html>
